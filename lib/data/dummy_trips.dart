@@ -1,0 +1,40 @@
+import '../models/trip_model.dart';
+
+final List<Trip> dummyTrips = [
+  Trip(
+    id: '1',
+    title: 'Trip 1',
+    image: 'assets/images/location_1.jpg',
+    location: 'Buleleng - Denpasar',
+    category: 'Watersport, Hiking',
+    author: 'Steven',
+    participants: 1000,
+    rating: 8.0,
+    reviewCount: 300,
+    price: '100.000',
+  ),
+  Trip(
+    id: '2',
+    title: 'Trip 2',
+    image: 'assets/images/location_2.jpg',
+    location: 'Ubud - Kintamani',
+    category: 'Nature',
+    author: 'Dave',
+    participants: 1000,
+    rating: 5.0,
+    reviewCount: 120,
+    price: '200.000',
+  ),
+  Trip(
+    id: '3',
+    title: 'Trip 3',
+    image: 'assets/images/location_3.jpg',
+    location: 'Buleleng - Denpasar',
+    category: 'Hiking',
+    author: 'Sindy',
+    participants: 1000,
+    rating: 8.0,
+    reviewCount: 500,
+    price: '100.000',
+  ),
+];
